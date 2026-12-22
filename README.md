@@ -26,14 +26,14 @@
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/yamin143/">
-    <img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116" />
-  </a>
   <a href="https://codeforces.com/profile/yamin01724">
     <img src="https://img.shields.io/badge/Codeforces-0D1117?style=flat-square&logo=codeforces&logoColor=58A6FF" />
   </a>
   <a href="https://www.codechef.com/users/md_yamin">
     <img src="https://img.shields.io/badge/CodeChef-0D1117?style=flat-square&logo=codechef&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/yamin143/">
+    <img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116" />
   </a>
 </p>
 
