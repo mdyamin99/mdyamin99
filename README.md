@@ -157,15 +157,17 @@ A project management application focused on managing projects and related workfl
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mdyamin99&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=1f6feb&area=true&hide_border=true"
+    src="https://gitshine.com/graph?username=mdyamin99&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&hide_border=true"
     width="100%"
-    alt="GitHub Contribution Activity Graph"
+    alt="Md Yamin GitHub Contribution Activity"
   />
 </p>
+
 
 ---
 
