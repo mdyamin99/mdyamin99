@@ -101,26 +101,6 @@ I believe in continuous learning, writing clean code, and solving real-world pro
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
-## 💼 Featured Projects
-
-### 1. Product Management
-
-A full-stack product management application with modern backend architecture.
-
-**Technologies:** Node.js, TypeScript, React, PostgreSQL, Redis, Docker.
-
-🔗 [View Project](https://github.com/mdyamin99/Product-Management)
-
-### 2. Project Management
-
-A project management application focused on managing projects and related workflows.
-
-🔗 [View Project](https://github.com/mdyamin99/Project-Management)
-
----
-
 <!-- ================= GITHUB STATS ================= -->
 
 ## 📊 GitHub Statistics
