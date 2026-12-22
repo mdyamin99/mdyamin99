@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  📍 Rajbari, Bangladesh
+  📍 Rajbari, Dhaka, Bangladesh
   &nbsp; • &nbsp;
   📧 <a href="mailto:yamin01724@gmail.com">Email Me</a>
 </p>
@@ -69,7 +69,7 @@ I believe in continuous learning, writing clean code, and solving real-world pro
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,cpp,python" />
+  <img src="https://skillicons.dev/icons?i=js,ts,c,cpp,python" />
 </p>
 
 ### Frontend Development
@@ -87,7 +87,7 @@ I believe in continuous learning, writing clean code, and solving real-world pro
 ### Database & Caching
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" />
+  <img src="https://skillicons.dev/icons?i=postgres,redis" />
 </p>
 
 ### DevOps & Tools
@@ -154,15 +154,21 @@ A project management application focused on managing projects and related workfl
 
 ---
 
+
+---
+
 ## 📈 Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mdyamin99&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&area_color=1f6feb&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mdyamin99&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=1f6feb&area=true&hide_border=true"
     width="100%"
-    alt="GitHub Contribution Activity"
+    alt="GitHub Contribution Activity Graph"
   />
 </p>
+
+---
+
 
 ---
 
