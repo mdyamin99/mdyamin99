@@ -26,9 +26,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdyamin99">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" />
-  </a>
   <a href="https://leetcode.com/u/yamin143/">
     <img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116" />
   </a>
